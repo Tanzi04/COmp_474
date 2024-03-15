@@ -33,3 +33,4 @@ Rule‑based expert systems, blackboard architecture, and agent‑based. Knowled
 
 Component(s):
 Lecture 3 hours per week; Laboratory 2 hours per week
+
