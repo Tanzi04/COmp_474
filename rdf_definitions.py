@@ -6,6 +6,9 @@ g = Graph()
 # Namespaces
 EX = Namespace("http://example.org/vocab/")
 
+# Bind the namespace prefix for nicer Turtle output
+g.bind("ex", EX)
+
 # Define classes
 g.add((EX.Course, RDFS.subClassOf, FOAF.Document))
 g.add((EX.Lecture, RDFS.subClassOf, EX.Course))
@@ -18,4 +21,5 @@ g.add((EX.Reading, RDFS.subClassOf, EX.Content))
 g.add((EX.OtherMaterial, RDFS.subClassOf, EX.Content))
 
 # Serialization
-print(g.serialize(format="turtle")
+turtle_data = g.serialize(format="turtle")
+print(turtle_data)
