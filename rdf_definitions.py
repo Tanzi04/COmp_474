@@ -18,4 +18,4 @@ g.add((EX.Reading, RDFS.subClassOf, EX.Content))
 g.add((EX.OtherMaterial, RDFS.subClassOf, EX.Content))
 
 # Serialization
-print(g.serialize(format="turtle").decode("utf-8"))
+print(g.serialize(format="turtle")
