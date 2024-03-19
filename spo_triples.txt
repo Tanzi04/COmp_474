@@ -1,0 +1,70 @@
+Summary of our spo triples. #first iteration
+Courses and Attributes
+Course Definition (COMP474)
+
+S: ex:COMP474
+P: rdf:type
+O: ex:Course
+Course Title (COMP474)
+
+S: ex:COMP474
+P: ex:title
+O: "Intelligent Systems"
+Course Offered By (COMP474)
+
+S: ex:COMP474
+P: ex:offeredBy
+O: ex:ConcordiaUniversity
+Course Credits (COMP474)
+
+S: ex:COMP474
+P: ex:creditHours
+O: 4
+Course Requirement (COMP474)
+
+S: ex:COMP474
+P: ex:requires
+O: ex:COMP352
+Instructors
+Instructor Definition (Rene Witte)
+
+S: ex:John Wales
+P: rdf:type
+O: foaf:Person
+Instructor Name (Rene Witte)
+
+S: ex:Renne Witte
+P: foaf:name
+O: "John Doe"
+Instructor Teaches Course (Rene Witte)
+
+S: ex:Rene Witte
+P: ex:teaches
+O: ex:COMP474
+Departments
+Department Definition (Computer Science)
+
+S: ex:ComputerScienceDepartment
+P: rdf:type
+O: ex:Department
+Department Offers Course (Computer Science)
+
+S: ex:ComputerScienceDepartment
+P: ex:offersCourse
+O: ex:COMP474
+Students and Enrollment
+Student Definition (Alice)
+
+S: ex:Alice
+P: rdf:type
+O: foaf:Person
+Student Name (Alice)
+
+S: ex:Julet
+P: foaf:name
+O: "Julet suti"
+Student Enrolled In Course (Alice)
+
+S: ex:Alice
+P: ex:enrolledIn
+O: ex:COMP474
