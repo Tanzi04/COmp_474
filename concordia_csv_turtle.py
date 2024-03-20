@@ -18,7 +18,7 @@ csv_file_path = r'C:\Users\yvichivy\roboprof\COMP_474_Roboprof\concordia_courses
 with open(csv_file_path, newline='', encoding='utf-16') as csvfile:
     reader = csv.DictReader(csvfile)
     for row in reader:
-        # Adjust the following according to your actual CSV structure
+        # Extracting to match RDF structure
         course_uri = ex[row['Course ID']]
         
         # Add RDF type (class) for the course
