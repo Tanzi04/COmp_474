@@ -1,0 +1,140 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dce: <http://purl.org/dc/elements/1.1/> .
+@prefix vivo: <http://vivoweb.org/ontology/core#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix ex: <http://example.org/vocab#> .
+
+# Universities
+ex:ConcordiaUniversity 
+    a ex:University ;
+    foaf:name "Concordia University" ;
+    dbo:wikiPageExternalLink <https://dbpedia.org/page/Concordia_University> ;
+    foaf:homepage <http://www.concordia.ca/> .
+
+# Courses
+ex:Comp474 
+    a ex:Course ;
+    rdfs:label "Intelligent Systems" ;
+    ex:subject "COMP" ;
+    ex:number "474" ;
+    ex:credits 3 ;
+    dce:description "Introduction to Artificial Intelligence, focusing on knowledge representation and reasoning." ;
+    rdfs:seeAlso <http://example.org/courses/comp474> ;
+    ex:offeredBy ex:ConcordiaUniversity .
+
+ex:Soen691 
+    a ex:Course ;
+    rdfs:label "Advanced Software Engineering" ;
+    ex:subject "SOEN" ;
+    ex:number "691" ;
+    ex:credits 4 ;
+    dce:description "Covers advanced topics in software engineering including latest trends and research areas." ;
+    rdfs:seeAlso <http://example.org/courses/soen691> ;
+    ex:offeredBy ex:ConcordiaUniversity .
+
+# Lectures
+ex:Comp474_Lecture1 
+    a ex:Lecture ;
+    ex:number 1 ;
+    rdfs:label "Knowledge Graphs Introduction" ;
+    ex:partOf ex:Comp474 ;
+    rdfs:seeAlso <http://example.org/lectures/comp474/lecture1> .
+
+# Topics
+ex:KnowledgeGraphs 
+    a ex:Topic ;
+    rdfs:label "Knowledge Graphs" ;
+    dbo:wikiPageExternalLink <https://dbpedia.org/resource/Knowledge_Graph> ;
+    ex:coveredIn ex:Comp474 .
+
+# Students
+ex:ReneWitte 
+    a ex:Student ;
+    foaf:givenName "Rene" ;
+    foaf:familyName "Witte" ;
+    ex:idNumber "RW123" ;
+    foaf:mbox <mailto:rene.witte@example.org> ;
+    ex:completedCourse ex:Comp474 ;
+    ex:achievedGrade "A" .
+
+# Competencies
+ex:KnowledgeGraphsCompetency
+    a ex:Topic ;
+    rdfs:label "Knowledge Graph Competency" ;
+    ex:achievedBy ex:ReneWitte ;
+    ex:viaCourse ex:Comp474 .
+
+# Materials
+ex:Comp474_SlideSet1 
+    a ex:Material ;
+    rdfs:label "Intro to Knowledge Graphs - Slides" ;
+    ex:forLecture ex:Comp474_Lecture1 ;
+    ex:type "Slides" ;
+    rdfs:seeAlso <http://example.org/materials/comp474/slideSet1> .
+
+### Additional Resources for Courses
+ex:Comp474_AdditionalResources
+    a ex:Material ;
+    rdfs:label "Supplementary Readings for Intelligent Systems" ;
+    ex:forCourse ex:Comp474 ;
+    ex:type "Readings" ;
+    rdfs:seeAlso <http://example.org/materials/comp474/additionalResources> .
+
+### Course Outlines
+ex:Comp474_Outline
+    a ex:Material ;
+    rdfs:label "Course Outline for Intelligent Systems" ;
+    ex:forCourse ex:Comp474 ;
+    ex:type "Outline" ;
+    rdfs:seeAlso <http://example.org/materials/comp474/outline.pdf> .
+
+### Reading Materials by Topic and Course
+ex:KnowledgeGraphs_Reading
+    a ex:Material ;
+    rdfs:label "Foundational Papers on Knowledge Graphs" ;
+    ex:forTopic ex:KnowledgeGraphs ;
+    ex:type "Reading" ;
+    rdfs:seeAlso <http://example.org/materials/knowledgeGraphs/readingList> .
+
+### Lecture Content Details
+ex:Comp474_Lecture1_Slides
+    a ex:Material ;
+    rdfs:label "Introduction to Knowledge Graphs - Lecture 1 Slides" ;
+    ex:forLecture ex:Comp474_Lecture1 ;
+    ex:type "Slides" ;
+    rdfs:seeAlso <http://example.org/materials/comp474/lecture1/slides.pdf> .
+
+ex:Comp474_Lecture1_Video
+    a ex:Material ;
+    rdfs:label "Lecture 1 Video - Knowledge Graphs Introduction" ;
+    ex:forLecture ex:Comp474_Lecture1 ;
+    ex:type "Video" ;
+    rdfs:seeAlso <http://example.org/materials/comp474/lecture1/video.mp4> .
+
+### Student Transcripts and Competencies
+ex:ReneWitte_Transcript
+    a ex:Material ;
+    rdfs:label "Transcript of Rene Witte" ;
+    ex:forStudent ex:ReneWitte ;
+    ex:type "Transcript" ;
+    rdfs:seeAlso <http://example.org/students/ReneWitte/transcript.pdf> .
+
+### Modeling Competencies Achieved by Students
+ex:ReneWitte_KnowledgeGraphsCompetency
+    a ex:Competency ;
+    rdfs:label "Competency in Knowledge Graphs - Rene Witte" ;
+    ex:achievedBy ex:ReneWitte ;
+    ex:viaCourse ex:Comp474 ;
+    dbo:wikiPageExternalLink <https://dbpedia.org/resource/Knowledge_Graph> .
+
+### Modeling Retaken Courses with Different Grades
+ex:ReneWitte_Comp474_SecondAttempt
+    a ex:CourseAttempt ;
+    ex:course ex:Comp474 ;
+    ex:student ex:ReneWitte ;
+    ex:attemptNumber 2 ;
+    ex:achievedGrade "A+" .
+
