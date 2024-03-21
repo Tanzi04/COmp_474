@@ -72,6 +72,10 @@ focu:CourseAttempt
     rdf:type rdfs:Class ;
     rdfs:label "CourseAttempt" .
 
+focu:TranscriptEntryList
+    rdf:type owl:Class ;
+    rdfs:label "TranscriptEntryList" .
+
 ### Properties
 focu:offeredBy
     rdf:type rdf:Property ;
@@ -192,3 +196,21 @@ focu:attemptNumber
     rdfs:domain focu:CourseAttempt ;
     rdfs:range xsd:integer ;
     rdfs:label "attemptNumber" .
+
+focu:transcript
+    rdf:type rdf:Property ;
+    rdfs:domain foaf:Person ;
+    rdfs:range focu:TranscriptEntryList ;
+    rdfs:label "transcript" .
+
+focu:courseEntry
+    rdf:type rdf:Property ;
+    rdfs:domain focu:TranscriptEntryList ;
+    rdfs:range focu:Course ;
+    rdfs:label "course" .
+
+focu:gradeEntry
+    rdf:type rdf:Property ;
+    rdfs:domain focu:TranscriptEntryList ;
+    rdfs:range xsd:string ;
+    rdfs:label "grade" .
