@@ -1,0 +1,25 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX focu: <http://focu.io/schema#>
+
+SELECT ?course ?courseName
+WHERE {
+  ?course rdf:type focu:Course ;
+          focu:description ?description .
+  ?topic rdf:type focu:Topic ;
+         rdfs:label "Machine Learning" .
+  ?course focu:hasTopic ?topic .
+  OPTIONAL { ?course focu:number ?courseNumber }
+  OPTIONAL { ?course focu:subject ?courseSubject }
+  BIND(concat(?courseSubject, ?courseNumber) AS ?courseName)
+}
+
+
+
+
+expected : 
+
+
+course	                           courseName
+focu:COMP474	"Computer Science 474"
+focu:COMP352	"Computer Science 352"

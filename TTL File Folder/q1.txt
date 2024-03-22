@@ -1,0 +1,25 @@
+PREFIX focu: <http://example.org/focu#>
+
+# List all courses offered by Concordia University
+SELECT ?course ?subject ?number ?credits ?description ?homepage
+WHERE {
+  ?course rdf:type focu:Course ;
+         focu:offeredBy focu:ConcordiaUniversity ;
+         focu:subject ?subject ;
+         focu:number ?number ;
+         focu:credits ?credits ;
+         focu:description ?description .
+  OPTIONAL { ?course foaf:homepage ?homepage }
+}
+
+# List all courses offered by McGill University
+SELECT ?course ?subject ?number ?credits ?description ?homepage
+WHERE {
+  ?course rdf:type focu:Course ;
+         focu:offeredBy focu:McGillUniversity ;
+         focu:subject ?subject ;
+         focu:number ?number ;
+         focu:credits ?credits ;
+         focu:description ?description .
+  OPTIONAL { ?course foaf:homepage ?homepage }
+}

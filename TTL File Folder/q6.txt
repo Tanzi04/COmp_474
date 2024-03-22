@@ -1,0 +1,25 @@
+how many credits 474 ? 
+
+PREFIX focu: <http://focu.io/schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?course ?credits
+WHERE {
+  ?course a focu:Course ;
+          focu:number "474"^^xsd:string ;
+          focu:credits ?credits .
+}
+
+
+how many credit soen 387 ?
+
+PREFIX focu: <http://focu.io/schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?course ?credits
+WHERE {
+  ?course a focu:Course ;
+          focu:subject "Software Engineering"^^xsd:string ;
+          focu:number "387"^^xsd:string ;
+          focu:credits ?credits .
+}

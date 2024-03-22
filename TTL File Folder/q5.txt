@@ -1,0 +1,23 @@
+What materials are available for the course COMP472?
+PREFIX focu: <http://focu.io/schema#>
+
+SELECT ?material ?type ?title
+WHERE {
+  ?material focu:partOf ?lecture .
+  ?lecture focu:partOf focu:COMP472 .
+  ?material focu:materialType ?type .
+  ?material focu:title ?title .
+}
+
+
+What readings are recommended for "Machine Learning"?
+PREFIX focu: <http://focu.io/schema#>
+
+SELECT ?reading ?course
+WHERE {
+  ?reading focu:materialType "Readings" .
+  ?reading focu:partOf ?lecture .
+  ?lecture focu:coveredIn ?course .
+  ?topic rdfs:label "Machine Learning" .
+  ?lecture focu:discusses ?topic .
+}
