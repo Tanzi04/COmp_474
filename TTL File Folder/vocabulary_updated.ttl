@@ -1,0 +1,230 @@
+@prefix focu: <http://focu.io/schema#> .
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# University resources-------------------------------------------------------------
+# This part covers what a university is in this turtle.
+# We have 2 qualities, we have defined that a university is a class,
+# with the property of a name and a dbpedia link
+focu:University a rdfs:Class ;
+    rdfs:label "University" ;
+    rdfs:comment "A class to define a university instance"@en ..
+
+# University properties
+focu:name a rdf:Property ;
+    rdfs:domain focu:University ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "name" ;
+    rdfs:comment "the name defined for the university"@en.
+
+focu:dbpediaLink a rdf:Property ;
+    rdfs:domain focu:University ;
+    rdfs:range dbo:University ;
+    rdfs:label "dbpediaLink" ;
+    rdfs:comment "this is used to link the online URI of the university "@en .
+
+
+# University instances
+focu:Concordia_University a focu:University ;
+    focu:name "Concordia University" ;
+    focu:dbpediaLink <https://dbpedia.org/page/Concordia_University> .
+
+
+# Course resources---------------------------------------------------------------------
+# Here we are definining the class and properties of courses.
+# Use of vivo and foaf seem unneeded for now since we have such a particular implementation
+# but it is difficult going over the documentation for it as well
+
+focu:Course a rdfs:Class ;
+    rdfs:label "Course" ;
+    rdfs:comment "This is a user-defined class to define an instance of a course"@en ..
+
+# Course properties
+focu:courseName a rdf:Property ;
+    rdfs:domain focu:Course ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "courseName" ;
+    rdfs:comment "A property of course to define the course NAME"@en .
+
+focu:courseSubject a rdf:Property ;
+    rdfs:domain focu:Course ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "courseSubject" ;
+    rdfs:comment "A property of course to define the course SUBJECT"@en .
+
+focu:courseNumber a rdf:Property ;
+    rdfs:domain focu:Course ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "courseNumber" ;
+    rdfs:comment "A property of course to define the course NUMBER"@en .
+
+focu:courseCredits a rdf:Property ;
+    rdfs:domain focu:Course ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "courseCredits" ;
+    rdfs:comment "a property of course to define the course NUMBER OF CREDITS"@en .
+
+focu:courseDescription a rdf:Property ;
+    rdfs:domain focu:Course ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "courseDescription" ;
+    rdfs:comment "A property of course to define the course DESCRIPTION"@en .
+
+focu:courseWebpage a rdf:Property ;
+    rdfs:domain focu:Course ;
+    rdfs:range rdfs:Resource ;
+    rdfs:label "courseWebpage" ;
+    rdfs:comment "a property of course to define the course WEBPAGE (If it exists)"@en .
+
+focu:courseOutline a rdf:Property ;
+    rdfs:domain focu:Course ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "courseOutline" ;
+    rdfs:comment "a property of course to define the course OUTLINE"@en .
+
+
+# Lecture resources---------------------------------------------------------------------
+# Here we are definining lectures
+# For part 1, we will need to hardcode some things,
+# this will serve as the definition
+
+focu:Lecture a rdfs:Class ;
+    rdfs:label "Lecture" ;
+    rdfs:comment "This is a class to instantiate the class for a LECTURE"@en .
+
+# Lecture properties
+focu:lectureNumber a rdf:Property ;
+    rdfs:domain focu:Lecture ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "lectureNumber" ;
+    rdfs:comment "This is a property of lecture to define the LECTURE NUMBER"@en .
+
+focu:lectureName a rdf:Property ;
+    rdfs:domain focu:Lecture ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "lectureName" ;
+    rdfs:comment "This is a property of lecture to define the LECTURE NAME"@en .
+
+focu:lectureContent a rdf:Property ;
+    rdfs:domain focu:Lecture ;
+    rdfs:range focu:LectureContent ;
+    rdfs:label "lectureContent" ;
+    rdfs:comment "This is a property of lecture to define the LECTURE CONTENT"@en .
+
+focu:lectureWebpage a rdf:Property ;
+    rdfs:domain focu:Lecture ;
+    rdfs:range rdfs:Resource ;
+    rdfs:label "lectureWebpage" ;
+    rdfs:comment "This is a property of lecture to define the LECTURE WEBPAGE (If it's defined)"@en .
+
+# Lecture content subclass hierarchy
+focu:LectureContent a rdfs:Class ;
+    rdfs:label "LectureContent" ;
+    rdfs:comment "This is a property of lecture to define a SUBCLASS showing the CONTENT"@en .
+
+focu:Slides a rdfs:Class ;
+    rdfs:subClassOf focu:LectureContent ;
+    rdfs:label "Slides" ;
+    rdfs:comment "This is a property of lecture to define a SUBCLASS showing the SLIDES"@en .
+
+focu:Worksheets a rdfs:Class ;
+    rdfs:subClassOf focu:LectureContent ;
+    rdfs:label "Worksheets" ;
+    rdfs:comment "This is a property of lecture to define a SUBCLASS showing the WORKSHEETS"@en .
+
+focu:Readings a rdfs:Class ;
+    rdfs:subClassOf focu:LectureContent ;
+    rdfs:label "Readings" ;
+    rdfs:comment "This is a property of lecture to define a SUBCLASS showing the READINGS"@en .
+
+focu:OtherMaterial a rdfs:Class ;
+    rdfs:subClassOf focu:LectureContent ;
+    rdfs:label "OtherMaterial" ;
+    rdfs:comment "This is a property of lecture to define a SUBCLASS showing the ADDITIONAL MATERIAL"@en .
+
+
+# Topic resources --------------------------------------------------------------
+# We are here declaring topic resources
+# We would still need to probably extract some info for a course from
+# the csv file, but for now we'll assume it's hardcoded (same as students)
+
+focu:Topic a rdfs:Class ;
+    rdfs:label "Topic" ;
+    rdfs:comment "This new class creates an instance of topic to be used"@en .
+
+# Topic properties
+focu:topicName a rdf:Property ;
+    rdfs:domain focu:Topic ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "topicName" ;
+    rdfs:comment "A property of Topic to define a topic NAME"@en .
+
+focu:provenanceInfo a rdf:Property ;
+    rdfs:domain focu:Topic ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "provenanceInfo" ;
+    rdfs:comment "A property of Topic to define a topic's PROVENANCE INFO'"@en .
+
+focu:dbpediaLinkTopic a rdf:Property ;
+    rdfs:domain focu:Topic ;
+    rdfs:range dbo:Topic ;
+    rdfs:label "dbpediaLinkTopic" ;
+    rdfs:comment "A property of Topic to show the LINK of a topic to DBPEDIA"@en .
+
+ # Student resources ---------------------------------------------------------------
+ # defining a student is a lot of more elaborate and complex
+ # We will try to define these properties below
+
+focu:Student a rdfs:Class ;
+    rdfs:label "Student" ;
+    rdfs:comment "A class which will be used to instantiate a new STUDENT"@en .
+
+# Student properties
+focu:studentName a rdf:Property ;
+    rdfs:domain focu:Student ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "studentName" ;
+    rdfs:comment "A property of student to define a the student's NAME (first and last as a string)"@en .
+
+focu:studentID a rdf:Property ;
+    rdfs:domain focu:Student ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "studentID" ;
+    rdfs:comment "A property of student to define a the student's ID"@en .
+
+focu:studentEmail a rdf:Property ;
+    rdfs:domain focu:Student ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "studentEmail" ;
+    rdfs:comment "A property of student to define a the student's EMAIL"@en .
+
+focu:completedCourse a rdf:Property ;
+    rdfs:domain focu:Student ;
+    rdfs:range focu:CompletedCourse ;
+    rdfs:label "completedCourse" ;
+    rdfs:comment "A property of student to define a list of completed courses"@en .
+
+focu:gradeAchieved a rdf:Property ;
+    rdfs:domain focu:Student ;
+    rdfs:range rdfs:Literal ;
+    rdfs:label "gradeAchieved" ;
+    rdfs:comment "A property of student to define the student's GRADES for a given COURSE"@en .
+
+focu:competency a rdf:Property ;
+    rdfs:domain focu:Student ;
+    rdfs:range focu:Competency ;
+    rdfs:label "competency" ;
+    rdfs:comment "A property of student to define a the student's COMPETENCIES"@en .
+
+# Completed course subclass hierarchy
+focu:CompletedCourse a rdfs:Class ;
+    rdfs:subClassOf focu:Course ;
+    rdfs:label "CompletedCourse" ;
+    rdfs:comment "A property of student that displays a subclass of completed courses under courses"@en .
+
+# Competency subclass hierarchy
+focu:Competency a rdfs:Class ;
+    rdfs:subClassOf focu:Topic ;
+    rdfs:label "Competency" ;
+    rdfs:comment "A property of student to show a the student's competency under courses"@en .

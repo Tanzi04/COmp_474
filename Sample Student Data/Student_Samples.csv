@@ -1,0 +1,3 @@
+"""NAME"", ""ID"", ""EMAIL"", ""COMPLETED"", ""GRADES"",  ""RETAKEN"", ""COMPETENCIES"""
+"""Abby Turner"", ""40145748"", ""AbbyTurner@concordia.ca"", ""COEN 243, COEN 244, COEN 231, COEN 352, COMP 474"", ""COEN 231"",  ""A+, B, A-, C, C+, B+"" ""object-oriented programming, c++, cpp, classes, deep learning, dl, artificial intelligence, AI, data structures"""
+"""Dmitry Rozhdestvenskiy"", ""40037412"", ""Dmitry@gmail.com"", ""ELEC 311, ELEC 372, COEN 243, COEN 490"", ""A+, A-, B+, A+"", ""COEN 243"", ""object-oriented programming, c++, cpp, control systems, capstone design, transistors, circuit design"""
