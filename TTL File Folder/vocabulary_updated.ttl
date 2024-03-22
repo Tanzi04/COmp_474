@@ -9,7 +9,7 @@
 # with the property of a name and a dbpedia link
 focu:University a rdfs:Class ;
     rdfs:label "University" ;
-    rdfs:comment "A class to define a university instance"@en ..
+    rdfs:comment "A class to define a university instance"@en .
 
 # University properties
 focu:name a rdf:Property ;
@@ -38,7 +38,7 @@ focu:Concordia_University a focu:University ;
 
 focu:Course a rdfs:Class ;
     rdfs:label "Course" ;
-    rdfs:comment "This is a user-defined class to define an instance of a course"@en ..
+    rdfs:comment "This is a user-defined class to define an instance of a course"@en .
 
 # Course properties
 focu:courseName a rdf:Property ;
