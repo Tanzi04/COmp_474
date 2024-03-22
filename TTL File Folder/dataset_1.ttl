@@ -11,17 +11,13 @@
 ### Classes
 
 # Universities
-focu:ConcordiaUniversity rdf:type focu:University ;
-    foaf:name "Concordia University"^^xsd:string ;
-    dbo:wikiPageExternalLink <https://dbpedia.org/page/Concordia_University>^^xsd:anyURI ;
-    foaf:homepage <http://www.concordia.ca/>^^xsd:anyURI ;
-    rdfs:seeAlso <http://www.wikidata.org/entity/Q1140372>^^xsd:anyURI .
+
 
 focu:McGillUniversity rdf:type focu:University ;
     foaf:name "McGill University"^^xsd:string ;
-    dbo:wikiPageExternalLink <https://dbpedia.org/page/McGill_University>^^xsd:anyURI ;
-    foaf:homepage <http://www.mcgill.ca/>^^xsd:anyURI ;
-    rdfs:seeAlso <http://www.wikidata.org/entity/Q180472>^^xsd:anyURI .
+    dbo:wikiPageExternalLink <https://dbpedia.org/page/McGill_University>;
+    foaf:homepage <http://www.mcgill.ca/> ;
+    rdfs:seeAlso <http://www.wikidata.org/entity/Q180472> .
 
 # # courses
 vivo:Course
@@ -32,7 +28,7 @@ vivo:Course
 focu:COMP474 rdf:type vivo:Course ;
     focu:subject "Computer Science"^^xsd:string ;
     focu:number "474"^^xsd:string ;
-    focu:credits 4^^xsd:integer ;
+    focu:credits "4"^^xsd:integer ;
     focu:description "Intelligent Systems."^^xsd:string ;
     focu:offeredBy focu:ConcordiaUniversity ;
     foaf:homepage <http://www.concordia.ca/comp474> ;
@@ -42,7 +38,7 @@ focu:COMP474 rdf:type vivo:Course ;
 focu:COMP352 rdf:type vivo:Course ;
     focu:subject "Computer Science"^^xsd:string ;
     focu:number "352"^^xsd:string ;
-    focu:credits 3^^xsd:integer ;
+    focu:credits "3"^^xsd:integer ;
     focu:description "Data Structures and Algorithms. Covers fundamental data structures, their design, analysis, and implementation techniques."^^xsd:string ;
     focu:offeredBy focu:ConcordiaUniversity ;
     foaf:homepage <http://www.concordia.ca/comp352> ;
@@ -53,7 +49,7 @@ focu:COMP352 rdf:type vivo:Course ;
 focu:COMP472 rdf:type vivo:Course ;
     focu:subject "Computer Science"^^xsd:string ;
     focu:number "472"^^xsd:string ;
-    focu:credits 4^^xsd:integer ;
+    focu:credits "4"^^xsd:integer ;
     focu:description "Artificial Intelligence."^^xsd:string ;
     focu:offeredBy focu:ConcordiaUniversity ;
     foaf:homepage <http://www.concordia.ca/comp472> ;
@@ -64,7 +60,7 @@ focu:COMP472 rdf:type vivo:Course ;
 focu:ENGR201 rdf:type vivo:Course ;
     focu:subject "Engineering"^^xsd:string ;
     focu:number "201"^^xsd:string ;
-    focu:credits 3^^xsd:integer ;
+    focu:credits "3"^^xsd:integer ;
     focu:description "Professional Practice and Responsibility in Engineering, focusing on ethics and law."^^xsd:string ;
     focu:offeredBy focu:ConcordiaUniversity ;
     foaf:homepage <http://www.concordia.ca/engr201> ;
@@ -75,7 +71,7 @@ focu:ENGR201 rdf:type vivo:Course ;
 focu:SOEN387 rdf:type vivo:Course ;
     focu:subject "Software Engineering"^^xsd:string ;
     focu:number "387"^^xsd:string ;
-    focu:credits 4^^xsd:integer ;
+    focu:credits "4"^^xsd:integer ;
     focu:description "Web-Based Enterprise Application Design, focusing on developing scalable web applications."^^xsd:string ;
     focu:offeredBy focu:ConcordiaUniversity ;
     foaf:homepage <http://www.concordia.ca/soen387> ;
