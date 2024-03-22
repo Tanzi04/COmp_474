@@ -1,4 +1,13 @@
-PREFIX focu: <http://example.org/focu#>
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> 
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> 
+@prefix dce: <http://purl.org/dc/elements/1.1/> 
+@prefix vivo: <http://vivoweb.org/ontology/core#> 
+@prefix foaf: <http://xmlns.com/foaf/0.1/> 
+@prefix dbo: <http://dbpedia.org/ontology/> 
+@prefix owl: <http://www.w3.org/2002/07/owl#> 
+@prefix focu: <http://focu.io/schema#> 
+
 
 # List all courses offered by Concordia University
 SELECT ?course ?subject ?number ?credits ?description ?homepage
