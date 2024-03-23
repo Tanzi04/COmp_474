@@ -63,5 +63,5 @@ As per the intructions of the outline, it holds all the relevant files for a cla
 
 Sample Student Data 
 
-holds the (apparently) badly formatted csv files. I've done so many iterations of this file 
+holds the (apparently)  formatted csv files. many iterations of this file in the future 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
