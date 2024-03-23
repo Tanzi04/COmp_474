@@ -1,0 +1,43 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vivo: <http://vivoweb.org/ontology/core#> .
+@prefix focu: <http://focu.io/schema#> .
+
+### Course Definitions
+
+# Concordia University Courses
+
+focu:COMP474 
+    rdf:type vivo:Course ;
+    focu:subject "Computer Science"^^xsd:string ;
+    focu:number "474"^^xsd:string ;
+    focu:credits 4^^xsd:integer ;
+    focu:description "Intelligent Systems."^^xsd:string ;
+    focu:offeredBy focu:ConcordiaUniversity .
+
+focu:COMP352 
+    rdf:type vivo:Course ;
+    focu:subject "Computer Science"^^xsd:string ;
+    focu:number "352"^^xsd:string ;
+    focu:credits 3^^xsd:integer ;
+    focu:description "Data Structures and Algorithms."^^xsd:string ;
+    focu:offeredBy focu:ConcordiaUniversity .
+
+# McGill University Courses
+
+focu:COMP307 
+    rdf:type vivo:Course ;
+    focu:offeredBy focu:McGillUniversity ;
+    focu:subject "Computer Science" ;
+    focu:number "307" ;
+    focu:credits 3 ;
+    focu:description "Principles of Web Development" .
+
+focu:COMP445 
+    rdf:type vivo:Course ;
+    focu:offeredBy focu:McGillUniversity ;
+    focu:subject "Computer Science" ;
+    focu:number "445" ;
+    focu:credits 3 ;
+    focu:description "Computational Linguistics" .

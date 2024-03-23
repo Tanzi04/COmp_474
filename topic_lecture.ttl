@@ -1,0 +1,39 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix focu: <http://focu.io/schema#> .
+
+focu:COMP474 a focu:Course ;
+    focu:courseName "Intelligent Systems"@en .
+
+# Lecture 1 covers an introduction
+focu:COMP474_Lecture1 a focu:Lecture ;
+    focu:partOf focu:COMP474 ;
+    focu:lectureNumber "1"^^xsd:string ;
+    focu:topic "Introduction to Intelligent Systems"@en .
+
+# Lecture 2 covers Machine Learning Basics
+focu:COMP474_Lecture2 a focu:Lecture ;
+    focu:partOf focu:COMP474 ;
+    focu:lectureNumber "2"^^xsd:string ;
+    focu:topic "Machine Learning Basics"@en .
+
+# Lecture 3 covers KNN
+focu:COMP474_Lecture3 a focu:Lecture ;
+    focu:partOf focu:COMP474 ;
+    focu:lectureNumber "3"^^xsd:string ;
+    focu:topic "KNN - k-nearest neighbors"@en .
+
+# Lecture 4 covers Linked Open Data
+focu:COMP474_Lecture4 a focu:Lecture ;
+    focu:partOf focu:COMP474 ;
+    focu:lectureNumber "4"^^xsd:string ;
+    focu:topic "Linked Open Data"@en .
+
+# Define the schema
+focu:Course rdf:type rdfs:Class .
+focu:Lecture rdf:type rdfs:Class .
+focu:courseName rdf:type rdf:Property .
+focu:partOf rdf:type rdf:Property .
+focu:lectureNumber rdf:type rdf:Property .
+focu:topic rdf:type rdf:Property .
