@@ -1,0 +1,76 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dce: <http://purl.org/dc/elements/1.1/> .
+@prefix vivo: <http://vivoweb.org/ontology/core#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dbo: <http://dbpedia.org/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix focu: <http://focu.io/schema#> .
+@prefix ex: <http://example.org/vocab/> .
+
+### Courses
+
+ex:COMP474 rdf:type vivo:Course ;
+    focu:subject "Computer Science" ;
+    focu:number "474" ;
+    focu:credits 3 ;
+    focu:description "Advanced topics in artificial intelligence" .
+
+ex:SOEN487 rdf:type vivo:Course ;
+    focu:subject "Software Engineering" ;
+    focu:number "487" ;
+    focu:credits 3 ;
+    focu:description "Web services and applications" .
+
+### Topics
+
+ex:MachineLearning rdf:type focu:Topic ;
+    rdfs:label "Machine Learning" .
+
+ex:WebServices rdf:type focu:Topic ;
+    rdfs:label "Web Services" .
+
+ex:ArtificialIntelligence rdf:type focu:Topic ;
+    rdfs:label "Artificial Intelligence" .
+
+### Materials
+
+ex:COMP474_Slides1 rdf:type focu:Material ;
+    focu:title "Introduction to Machine Learning" ;
+    focu:materialType "Slides" ;
+    focu:coveredIn ex:MachineLearning .
+
+ex:COMP474_Readings1 rdf:type focu:Material ;
+    focu:title "Deep Learning Fundamentals" ;
+    focu:materialType "Readings" ;
+    focu:coveredIn ex:MachineLearning .
+
+ex:SOEN487_Slides1 rdf:type focu:Material ;
+    focu:title "RESTful Services Introduction" ;
+    focu:materialType "Slides" ;
+    focu:coveredIn ex:WebServices .
+
+ex:SOEN487_Video1 rdf:type focu:Material ;
+    focu:title "Building Web Services with Java" ;
+    focu:materialType "Video" ;
+    focu:coveredIn ex:WebServices .
+
+### Linking Courses to Topics through Materials
+
+ex:COMP474_Slides1 focu:forCourse ex:COMP474 .
+ex:COMP474_Readings1 focu:forCourse ex:COMP474 .
+ex:SOEN487_Slides1 focu:forCourse ex:SOEN487 .
+ex:SOEN487_Video1 focu:forCourse ex:SOEN487 .
+
+### Adding properties to describe relationships
+
+focu:forCourse rdf:type rdf:Property ;
+    rdfs:domain focu:Material ;
+    rdfs:range vivo:Course ;
+    rdfs:label "for Course" .
+
+focu:coveredIn rdf:type rdf:Property ;
+    rdfs:domain focu:Material ;
+    rdfs:range focu:Topic ;
+    rdfs:label "covered In" .

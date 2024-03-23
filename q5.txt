@@ -1,0 +1,9 @@
+PREFIX focu: <http://focu.io/schema#>
+PREFIX ex: <http://example.org/vocab/>
+
+SELECT ?materialType ?title WHERE {
+  ?material focu:forCourse ex:COMP474 ; # Specify the course here
+            focu:coveredIn ex:MachineLearning ; # Specify the topic here
+            focu:materialType ?materialType ;
+            focu:title ?title .
+}
