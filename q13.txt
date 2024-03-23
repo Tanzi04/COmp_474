@@ -1,0 +1,10 @@
+PREFIX focu: <http://focu.io/schema#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
+SELECT ?course ?grade
+WHERE {
+  ?student a foaf:Person ;
+           foaf:idNumber "40037412" ;
+           focu:completedCourse ?course ;
+           focu:achievedGrade ?grade .
+}
