@@ -1,0 +1,11 @@
+ retrieve additional resources (links to web pages) for a specific course, let's say COMP474.
+
+PREFIX focu: <http://focu.io/schema#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?course ?webPage
+WHERE {
+  ?course rdf:type focu:Course ;
+          focu:number "474" ;
+          rdfs:seeAlso ?webPage .
+}

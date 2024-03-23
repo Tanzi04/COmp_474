@@ -1,0 +1,27 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vivo: <http://vivoweb.org/ontology/core#> .
+@prefix focu: <http://focu.io/schema#> .
+
+### Courses
+
+focu:COMP474 
+    rdf:type vivo:Course ;
+    focu:subject "Computer Science" ;
+    focu:number "474" ;
+    focu:credits 4 ;
+    focu:description "Intelligent Systems." ;
+    focu:offeredBy focu:ConcordiaUniversity ;
+    rdfs:seeAlso <https://example.org/COMP474-resources> .
+
+focu:COMP352 
+    rdf:type vivo:Course ;
+    focu:subject "Computer Science" ;
+    focu:number "352" ;
+    focu:credits 3 ;
+    focu:description "Data Structures and Algorithms." ;
+    focu:offeredBy focu:ConcordiaUniversity ;
+    rdfs:seeAlso <https://example.org/COMP352-resources> .
+
+
