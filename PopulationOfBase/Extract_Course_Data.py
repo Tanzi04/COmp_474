@@ -27,6 +27,7 @@ g.parse(file_path_vocab, format="turtle")
 # Create a new RDF graph to store the extracted information
 extracted_graph = Graph()
 
+extracted_graph.bind("focu", FOCU)
 # Read CSV file and process each line
 with open(file_path_csv, newline='', encoding='utf-8-sig') as csvfile:
     reader = csv.DictReader(csvfile)
