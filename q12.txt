@@ -1,0 +1,13 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX focu: <http://focu.io/schema#>
+PREFIX vivo: <http://vivoweb.org/ontology/core#>
+
+SELECT ?student ?givenName ?familyName
+WHERE {
+    ?course rdf:type vivo:Course ;
+            focu:number "474" .
+    ?student focu:completedCourse ?course ;
+             foaf:givenName ?givenName ;
+             foaf:familyName ?familyName .
+}
