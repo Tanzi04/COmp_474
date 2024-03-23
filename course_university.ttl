@@ -1,0 +1,57 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix focu: <http://focu.io/schema#> .
+
+### Universities
+focu:McGillUniversity a focu:University ;
+    focu:universityName "McGill University"@en .
+
+focu:ConcordiaUniversity a focu:University ;
+    focu:universityName "Concordia University"@en .
+
+### McGill Courses
+focu:COMP250 a focu:Course ;
+    focu:offeredBy focu:McGillUniversity ;
+    focu:subject "Computer Science"@en ;
+    focu:courseName "Introduction to Computer Science"@en .
+
+focu:COMP251 a focu:Course ;
+    focu:offeredBy focu:McGillUniversity ;
+    focu:subject "Computer Science"@en ;
+    focu:courseName "Data Structures and Algorithms"@en .
+
+### Concordia Courses - Existing
+focu:SOEN341 a focu:Course ;
+    focu:offeredBy focu:ConcordiaUniversity ;
+    focu:subject "Software Engineering"@en ;
+    focu:courseName "Software Process"@en .
+
+focu:COMP335 a focu:Course ;
+    focu:offeredBy focu:ConcordiaUniversity ;
+    focu:subject "Computer Science"@en ;
+    focu:courseName "Introduction to Theoretical Computer Science"@en .
+
+### Concordia Courses - New Additions
+focu:COMP474 a focu:Course ;
+    focu:offeredBy focu:ConcordiaUniversity ;
+    focu:subject "Computer Science"@en ;
+    focu:courseName "Intelligent Systems"@en .
+
+focu:COMP472 a focu:Course ;
+    focu:offeredBy focu:ConcordiaUniversity ;
+    focu:subject "Computer Science"@en ;
+    focu:courseName "Artificial Intelligence"@en .
+
+focu:SOEN487 a focu:Course ;
+    focu:offeredBy focu:ConcordiaUniversity ;
+    focu:subject "Software Engineering"@en ;
+    focu:courseName "Web Services and Applications"@en .
+
+### Schema Definitions
+focu:University rdf:type rdfs:Class .
+focu:Course rdf:type rdfs:Class .
+focu:universityName rdf:type rdf:Property .
+focu:offeredBy rdf:type rdf:Property .
+focu:subject rdf:type rdf:Property .
+focu:courseName rdf:type rdf:Property .
