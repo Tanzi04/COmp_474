@@ -1,0 +1,10 @@
+PREFIX focu: <http://focu.io/schema#>
+PREFIX vivo: <http://vivoweb.org/ontology/core#>
+
+SELECT ?course ?number ?description
+WHERE {
+  ?course rdf:type vivo:Course ;
+          focu:offeredBy focu:ConcordiaUniversity ;
+          focu:number ?number ;
+          focu:description ?description .
+}
