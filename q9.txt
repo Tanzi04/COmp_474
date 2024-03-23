@@ -1,0 +1,11 @@
+recommended reading material for comp474
+
+PREFIX focu: <http://focu.io/schema#>
+PREFIX ex: <http://example.org/vocab/>
+
+SELECT ?title WHERE {
+  ?material focu:coveredIn ex:MachineLearning .
+  ?material focu:materialType "Readings" .
+  ?material focu:title ?title .
+  ?material focu:forCourse ex:COMP474 .
+}
