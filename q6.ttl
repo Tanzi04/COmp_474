@@ -1,0 +1,41 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix vivo: <http://vivoweb.org/ontology/core#> .
+@prefix focu: <http://focu.io/schema#> .
+
+### Courses
+
+focu:COMP474 
+    rdf:type vivo:Course ;
+    focu:subject "Computer Science" ;
+    focu:number "474" ;
+    focu:credits 4;
+    focu:offeredBy "Concordia University" .
+
+focu:COMP352 
+    rdf:type vivo:Course ;
+    focu:subject "Computer Science" ;
+    focu:number "352" ;
+    focu:credits 3 ;
+    focu:offeredBy "Concordia University" .
+
+focu:SOEN487 
+    rdf:type vivo:Course ;
+    focu:subject "Software Engineering" ;
+    focu:number "487" ;
+    focu:credits 3 ;
+    focu:offeredBy "Concordia University" .
+
+focu:COMP307 
+    rdf:type vivo:Course ;
+    focu:subject "Computer Science" ;
+    focu:number "307" ;
+    focu:credits 3 ;
+    focu:offeredBy "McGill University" .
+
+focu:COMP445 
+    rdf:type vivo:Course ;
+    focu:subject "Computer Science" ;
+    focu:number "445" ;
+    focu:credits 3 ;
+    focu:offeredBy "McGill University" .

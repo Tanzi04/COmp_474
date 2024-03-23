@@ -1,0 +1,12 @@
+PREFIX focu: <http://focu.io/schema#>
+PREFIX vivo: <http://vivoweb.org/ontology/core#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?course ?credits
+WHERE {
+  ?course rdf:type vivo:Course ;
+          focu:offeredBy "Concordia University" ;
+          focu:number ?courseNumber ;
+          focu:credits ?credits .
+}
+ORDER BY ?courseNumber
