@@ -1,0 +1,10 @@
+PREFIX focu: <http://focu.io/schema#>
+PREFIX ex: <http://example.org/>
+
+SELECT ?materialType ?title WHERE {
+  ?material rdf:type focu:Material ;
+            focu:forCourse ex:COMP474 ;
+            focu:materialType ?materialType ;
+            focu:title ?title ;
+            focu:lectureNumber "1".
+}

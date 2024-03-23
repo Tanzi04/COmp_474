@@ -1,0 +1,24 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+@prefix focu: <http://focu.io/schema#>.
+@prefix ex: <http://example.org/>.
+
+ex:COMP474
+    rdf:type focu:Course ;
+    focu:number "474" ;
+    focu:title "Advanced Topics in Artificial Intelligence".
+
+ex:COMP474_Lecture1_Slides
+    rdf:type focu:Material ;
+    focu:forCourse ex:COMP474 ;
+    focu:materialType "Slides" ;
+    focu:title "Introduction to AI" ;
+    focu:lectureNumber "1".
+
+ex:COMP474_Lecture1_Readings
+    rdf:type focu:Material ;
+    focu:forCourse ex:COMP474 ;
+    focu:materialType "Readings" ;
+    focu:title "AI Basics" ;
+    focu:lectureNumber "1".
