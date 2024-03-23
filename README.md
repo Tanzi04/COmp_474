@@ -1,9 +1,14 @@
+as demanded by the teaching assistant , ttl files have been created , compiled and all working 
+
+sparql files are working and extract the 13 questions as per requirement.
+
 There are multiple files which are involved in this code base
 
 Files Extracted
 PopulationOfBase
 Sample Courses
 TTL File Folder
+questions 
 
 There are assitional query txt and csv files which are loose and they are used just to diplay how the query statements are made and tested
 
@@ -20,7 +25,7 @@ Moving on the folders:
 TTL File Folder holds all relevant TTL Files that we have defined.
 There's a few query files that aren't particularly interesting
 
-The main focus on this folder lies on vocabulary_updated.ttl
+The main focus on this folder lies on vocabulary_updated.ttl. the recent is dataset_1.ttl
 This was a hardcoded vocabulary which we used to try and encapsulate the relevant properties and classes for the vocabulary
 This file is called by a parser
 
@@ -46,7 +51,7 @@ Extract Course Data has been discussed. It is a parser that tries to call the re
 
 Merge_Course_Csv takes the two concordia csv files which hold all relevant info and merges them into one file for an easy extraction
 
-test.py was used as a test to try and figure out how python was reading the csv file - remains unresolved
+test.py was used as a test to try and figure out how python was reading the csv file 
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -58,6 +63,5 @@ As per the intructions of the outline, it holds all the relevant files for a cla
 
 Sample Student Data 
 
-holds the (apparently) badly formatted csv files. I've done so many iterations of this file trying to make it work that I've lost my mind. It keeps adding unnessary quotations and it destroys the parsing...
-
+holds the (apparently) badly formatted csv files. I've done so many iterations of this file 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
