@@ -33,8 +33,6 @@ def extract_text_from_folder(folder_path):
     return course_data
 
 
-
-# Example usage:
 output_path = "../Sample Courses"
 # Extract text from PDF files in the specified folder and organize by course
 course_texts = extract_text_from_folder(output_path)
