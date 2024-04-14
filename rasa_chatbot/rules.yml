@@ -1,0 +1,10 @@
+rules:
+- rule: Provide courses by university
+  steps:
+  - intent: list_courses_by_university
+  - action: action_list_courses
+
+- rule: Topics in course
+  steps:
+  - intent: topics_in_course
+  - action: action_show_topics
