@@ -1,67 +1,38 @@
-as demanded by the teaching assistant , ttl files have been created , compiled and all working 
+# Studybot Project
 
-sparql files are working and extract the 13 questions as per requirement.
+## Overview
+Studybot is an intelligent chatbot that uses a knowledge graph and natural language processing to answer university course-related questions.
 
-There are multiple files which are involved in this code base
+## Folder Structure
+- `data/`: Contains all RDF/TTL files storing the knowledge graph data about universities and courses.
+- `src/`: Contains all source code for the project.
+  - `chatbot/`: Rasa-based chatbot implementation.
+  - `entity_linking/`: Scripts for entity linking and triple creation.
+  - `triplification/`: Script to generate RDF triples from structured data.
+- `queries/`: SPARQL queries and their results.
+- `scripts/`: Utility scripts for managing the DBpedia Spotlight server.
 
-Files Extracted
-PopulationOfBase
-Sample Courses
-TTL File Folder
-questions 
+## Setup and Execution
+### Generating Triples
+1. Navigate to `src/triplification/`.
+2. Run `python generate_triples.py` to generate the RDF triples from data.
 
-There are assitional query txt and csv files which are loose and they are used just to diplay how the query statements are made and tested
+### Running the Chatbot
+1. Ensure Rasa is installed: `pip install rasa`
+2. Navigate to `src/chatbot/`.
+3. Train the model using `rasa train`.
+4. Start the action server using `rasa run actions`.
+5. In another terminal, launch the chatbot with `rasa shell`.
 
-A lot of these additional files were hardcoded and they were used as testing for multiple queries.
+### Entity Linking
+1. Navigate to `src/entity_linking/`.
+2. Execute `python linking_code.py` to perform entity linking and filtering.
 
-NOTE: Any python file that is not bounded by a folder is old code which did not fit our needs, it was scraped. Some of it was left laying around because some 
-of the research that the team had done on some implementations could be reused later on the main code
+## Entity Linking and Topic Creation
+Scripts in `src/entity_linking/` link entities from text to the knowledge base and create topic triples based on these entities.
 
+## Queries
+SPARQL queries are located in `queries/sparql_queries.txt`, with their outputs in `queries/query_results.txt`.
 
-Moving on the folders:
-
-
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-TTL File Folder holds all relevant TTL Files that we have defined.
-There's a few query files that aren't particularly interesting
-
-The main focus on this folder lies on vocabulary_updated.ttl. the recent is dataset_1.ttl
-This was a hardcoded vocabulary which we used to try and encapsulate the relevant properties and classes for the vocabulary
-This file is called by a parser
-
-This is the basis of 'extracted_courses.ttl'
-
-'extracted_courses.ttl' is the creation of a parser, which is called from PopulationOfBase (Extract_Course_Data.py) which attempts to map the vocabulary with the merged course csv file.
-
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Files Extracted 
-
-simply holds all the relevant csv files for the course population
-
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-PopulationOfBase
-
-Holds all of the relevant parsers.
-
-Note: That Extract_student_Data likely has an issue with the formating of the custom-made Sample Student data csv which we made in order to display how a student should be defined in the vocabulary
-
-Course_Class is no longer relevant as we decided to not carry all the information to list, but rather directly send everything from csv to ttl
-
-Extract Course Data has been discussed. It is a parser that tries to call the relevant ttl and csv files and attempts to merge the syntax to build the main database
-
-Merge_Course_Csv takes the two concordia csv files which hold all relevant info and merges them into one file for an easy extraction
-
-test.py was used as a test to try and figure out how python was reading the csv file 
-
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-Sample Courses
-
-As per the intructions of the outline, it holds all the relevant files for a class which would be needed to eventually map the large vocabulary for lecture and course content
-
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-Sample Student Data 
-
-holds the (apparently)  formatted csv files. many iterations of this file in the future 
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## Running DBPedia Spotlight Server
+Refer to the `scripts/` directory for scripts to manage the DBPedia Spotlight server.
