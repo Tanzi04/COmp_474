@@ -4,7 +4,7 @@
 Studybot is an intelligent chatbot that uses a knowledge graph and natural language processing to answer university course-related questions.
 
 ## Folder Structure
-- `data/`: Contains all RDF/TTL files storing the knowledge graph data about universities and courses.
+- `preprocessing/`: Contains all RDF/TTL files storing the knowledge graph data about universities and courses.
 - `src/`: Contains all source code for the project.
   - `chatbot/`: Rasa-based chatbot implementation.
   - `entity_linking/`: Scripts for entity linking and triple creation.
@@ -13,9 +13,13 @@ Studybot is an intelligent chatbot that uses a knowledge graph and natural langu
 - `scripts/`: Utility scripts for managing the DBpedia Spotlight server.
 
 ## Setup and Execution
+### Preprocessing Data
+1. Navigate to `preprocessing/`.
+2. Use the files `university_data.ttl` and `course_data.ttl` to prepare the RDF triples.
+
 ### Generating Triples
 1. Navigate to `src/triplification/`.
-2. Run `python generate_triples.py` to generate the RDF triples from data.
+2. Run `python generate_triples.py` to generate the RDF triples from preprocessing data.
 
 ### Running the Chatbot
 1. Ensure Rasa is installed: `pip install rasa`
