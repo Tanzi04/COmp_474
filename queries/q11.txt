@@ -1,9 +1,0 @@
-PREFIX foaf: <http://xmlns.com/foaf/0.1/>
-PREFIX focu: <http://focu.io/schema#>
-
-SELECT ?grade
-WHERE {
-  ?gradeEntry focu:student focu:AbbyTurner ;
-              focu:course focu:COMP474 ;
-              focu:grade ?grade .
-}

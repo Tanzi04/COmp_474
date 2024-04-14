@@ -1,8 +1,0 @@
-PREFIX focu: <http://focu.io/schema#>
-PREFIX ex: <http://example.org/vocab/>
-
-SELECT ?competencyLabel
-WHERE {
-  ex:COMP474 focu:competencies ?competency .
-  ?competency rdfs:label ?competencyLabel .
-}

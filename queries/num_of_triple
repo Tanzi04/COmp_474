@@ -1,3 +1,0 @@
-SELECT (COUNT(*) AS ?TotalTriples) WHERE {
-  ?s ?p ?o .
-}
