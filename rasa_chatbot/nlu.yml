@@ -1,0 +1,19 @@
+nlu:
+- intent: list_courses_by_university
+  examples: |
+    - List all courses offered by [Concordia University](university)
+    - Show courses at [McGill University](university)
+    
+- intent: courses_by_topic
+  examples: |
+    - In which courses is [deep learning](topic) discussed?
+    - Show courses that cover [machine learning](topic)
+
+- intent: topics_in_course
+  examples: |
+    - Which topics are covered in [COMP474](course) during lecture [2](lecture_number)?
+    - What is taught in lecture [3](lecture_number) of [SOEN387](course)?
+
+- intent: materials_for_topic
+  examples: |
+    - What materials are recommended for [machine learning](topic) in [COMP474](course)?
