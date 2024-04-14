@@ -1,0 +1,19 @@
+intents:
+- list_courses_by_university
+- courses_by_topic
+- topics_in_course
+- materials_for_topic
+
+entities:
+- university
+- topic
+- course
+- lecture_number
+
+actions:
+- action_list_courses
+- action_show_topics
+
+responses:
+  utter_ask_university:
+    - text: "Which university are you interested in?"
