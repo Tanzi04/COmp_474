@@ -1,1 +1,33 @@
+stories:
+- story: List courses by university query
+  steps:
+  - intent: list_courses_by_university
+  - action: action_list_courses
+  - slot_was_set:
+    - university: "Concordia University"
+  - action: utter_listed_courses
+
+- story: Find courses by topic
+  steps:
+  - intent: courses_by_topic
+  - action: action_find_courses_by_topic
+  - slot_was_set:
+    - topic: "machine learning"
+
+- story: Topics in a specific course and lecture
+  steps:
+  - intent: topics_in_course
+  - action: action_show_topics_in_course
+  - slot_was_set:
+    - course: "COMP474"
+    - lecture_number: "2"
+
+- story: Material recommendations for topic in a course
+  steps:
+  - intent: materials_for_topic
+  - action: action_show_materials_for_topic
+  - slot_was_set:
+    - topic: "deep learning"
+    - course: "COMP474"
+    - number: "101"
 
