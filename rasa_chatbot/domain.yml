@@ -1,19 +1,75 @@
 intents:
-- list_courses_by_university
-- courses_by_topic
-- topics_in_course
-- materials_for_topic
+  - list_courses_by_university
+  - list_courses_by_topic
+  - topics_in_course_lecture
+  - list_courses_by_subject
+  - recommended_materials
+  - course_credits
+  - additional_resources
+  - lecture_content_details
+  - recommended_reading
+  - gained_competencies
+  - student_grades
+  - students_completed_course
+  - print_transcript
 
 entities:
-- university
-- topic
-- course
-- lecture_number
+  - university
+  - topic
+  - course
+  - lecture_number
+  - subject
+  - material
+  - student
+  - number
 
-actions:
-- action_list_courses
-- action_show_topics
+slots:
+  university:
+    type: text
+  topic:
+    type: text
+  course:
+    type: text
+  lecture_number:
+    type: text
+  subject:
+    type: text
+  material:
+    type: text
+  student:
+    type: text
+  number:
+    type: text
 
 responses:
   utter_ask_university:
-    - text: "Which university are you interested in?"
+    - text: "Which university are you asking about?"
+  utter_ask_topic:
+    - text: "What topic are you interested in?"
+  utter_ask_course:
+    - text: "Which course do you want to know about?"
+  utter_ask_lecture_number:
+    - text: "Which lecture number?"
+  utter_ask_subject:
+    - text: "What subject are you interested in?"
+  utter_ask_material:
+    - text: "What type of materials are you looking for?"
+  utter_ask_student:
+    - text: "Which student's grades are you asking about?"
+  utter_ask_number:
+    - text: "What course number?"
+
+actions:
+  - action_list_courses_by_university
+  - action_list_courses_by_topic
+  - action_topics_in_course_lecture
+  - action_list_courses_by_subject
+  - action_recommended_materials
+  - action_course_credits
+  - action_additional_resources
+  - action_lecture_content_details
+  - action_recommended_reading
+  - action_gained_competencies
+  - action_student_grades
+  - action_students_completed_course
+  - action_print_transcript
