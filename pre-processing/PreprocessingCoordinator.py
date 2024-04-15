@@ -2,9 +2,7 @@ from os import listdir, makedirs
 from os.path import isfile, join, exists
 import errno
 
-from src.courseExtraction import CourseDataCollector
-from src.courseExtraction.CourseDataParser import CourseDataParser
-from src.courseExtraction.GradCourseExtraction import GradCourseExtraction
+
 
 
 # Source: https://stackoverflow.com/questions/273192/how-can-i-safely-create-a-nested-directory/14364249#14364249
