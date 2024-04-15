@@ -1,7 +1,4 @@
-import requests
-import re
 
-from src.courseExtraction.Course import Course
 
 all_grad_urls = ["https://www.concordia.ca/academics/graduate/calendar/current/fasc/ahsc-dip.html#diploma-courses",
 "https://www.concordia.ca/academics/graduate/calendar/current/fasc/jour-visual-dip.html#vj-dip-courses",
