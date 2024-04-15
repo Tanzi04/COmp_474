@@ -1,5 +1,3 @@
-import re
-from src.courseExtraction.Course import Course
 
 """
 This script extracts analyzes a single HTML file and searches for courses in it.
