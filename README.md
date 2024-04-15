@@ -6,7 +6,7 @@
 Studybot is an intelligent chatbot that uses a knowledge graph and natural language processing to answer university course-related questions.
 
 ## Folder Structure
-- `preprocessing/`: Contains all RDF/TTL files storing the knowledge graph data about universities and courses.
+- `preprocessing/`: Contains all RDF/TTL files storing the knowledge graph data about universities and courses , located on the recovered branch
 - `src/`: Contains all source code for the project.
   - `chatbot/`: Rasa-based chatbot implementation.
     - `actions.py`: Custom actions for the chatbot.
